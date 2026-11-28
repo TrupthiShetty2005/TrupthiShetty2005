@@ -39,13 +39,6 @@
 
 <br/>
 
-
-
-
-<h2>📈 Contribution Activity</h2>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=TrupthiShetty2005&bg_color=1b0a30&color=ff7ac6&line=b878ff&point=ffffff&area=true&area_color=b878ff&hide_border=true&radius=12" alt="Trupthi's GitHub contribution activity graph" width="100%">
-
 <h3>🐍 Watch the snake eat my contributions</h3>
 
 <picture>
