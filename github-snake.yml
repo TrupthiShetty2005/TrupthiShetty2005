@@ -1,12 +1,9 @@
 name: Generate Snake Animation
 
 on:
-  # Run automatically every day at 00:00 UTC
   schedule:
     - cron: "0 0 * * *"
-  # Allow manual runs from the Actions tab
   workflow_dispatch:
-  # Re-generate whenever this workflow file changes
   push:
     branches:
       - main
@@ -27,7 +24,6 @@ jobs:
     timeout-minutes: 10
 
     steps:
-      # Generate the snake SVGs (pink/purple theme) into ./dist
       - name: Generate snake
         uses: Platane/snk/svg-only@v3
         with:
@@ -36,7 +32,6 @@ jobs:
             dist/github-snake.svg?color_snake=%23e0287f&color_dots=%23f3e8ff,%23e9c9ff,%23d9a6ff,%23c27af0,%238f3fe3&color_dot_border=%23e4d4f5
             dist/github-snake-dark.svg?color_snake=%23ff5eb0&color_dots=%23241038,%23513080,%237f46b8,%23b45be0,%23ff7ac6&color_dot_border=%231b0a30
 
-      # Publish the generated files to the "output" branch
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
